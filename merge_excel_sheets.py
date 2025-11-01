@@ -2,19 +2,6 @@ import pandas as pd
 import os
 
 def merge_and_transpose_excel_sheets(input_path, output_path):
-    """
-    Reads an Excel file, transposes each sheet, and merges them into a single sheet in a new file.
-
-    In each source sheet, it's assumed:
-    - Column A contains parameter names (e.g., '厂商', '能源类型').
-    - Row 1 contains entity names (e.g., car models), which become the column headers.
-    - Cell A1 is the header for the parameters (e.g., '车型'), which becomes the index name.
-
-    The output will have:
-    - A single sheet with all data.
-    - Row 1 contains parameter names as headers.
-    - Each subsequent row represents an entity (car model) with its corresponding parameter values.
-    """
     try:
         if not os.path.exists(input_path):
             print(f"错误：找不到输入文件 '{input_path}'")

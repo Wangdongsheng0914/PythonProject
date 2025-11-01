@@ -3,17 +3,6 @@ import os
 import re
 
 def filter_data_by_images(excel_path, image_dir, output_path):
-    """
-    Filters an Excel file to keep only rows for which a corresponding image exists in a directory.
-
-    The matching is done by checking if the '车型' (car model) column in the Excel file
-    contains the base name of any image file in the specified directory.
-
-    Args:
-        excel_path (str): Path to the input Excel file ('cars_data_final.xlsx').
-        image_dir (str): Path to the directory containing car images.
-        output_path (str): Path to save the filtered Excel file.
-    """
     try:
         # Step 1: Check if input files and directories exist
         if not os.path.exists(excel_path):
